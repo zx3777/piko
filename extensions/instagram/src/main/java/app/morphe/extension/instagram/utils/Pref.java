@@ -38,7 +38,8 @@ public class Pref {
     private static final int FULL_SCREEN_WIDTH_CAP = 1080;
     // Instagram sizes image variants by the User-Agent's shorter screen side. At 2560 posts get
     // their originals and grid tiles 750 px variants; from 2880 grid tiles get 1080 px.
-    private static final int USER_AGENT_SCREEN_SIZE = 2560;
+    // Testing 4096 to see whether Instagram serves 4096px image variants to mobile.
+    private static final int USER_AGENT_SCREEN_SIZE = 4096;
 
     private static String removeLineBreaks(String value) {
         return value.replace("\r", "").replace("\n", "");
